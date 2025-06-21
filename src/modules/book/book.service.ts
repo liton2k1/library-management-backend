@@ -1,9 +1,13 @@
 import { Book } from './book.model';
 
+
+// create a book
 const createBook = async (payload: any) => {
     return await Book.create(payload);
 };
 
+
+// get all books
 const getAllBooks = async (query: any) => {
     const filter = query.filter;
     const sortBy = query.sortBy || 'createdAt';
@@ -19,14 +23,20 @@ const getAllBooks = async (query: any) => {
     return books;
 };
 
+
+// get a book by id
 const getBookById = async (id: string) => {
     return await Book.findById(id);
 };
 
+
+// update a book
 const updateBook = async (id: string, data: any) => {
     return await Book.findByIdAndUpdate(id, data, { new: true });
 };
 
+
+// delete a book
 const deleteBook = async (id: string) => {
     return await Book.findByIdAndDelete(id);
 };

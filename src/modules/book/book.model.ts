@@ -1,6 +1,8 @@
 import { Schema, model } from 'mongoose';
 import { IBook } from './book.interface';
 
+
+// book schema
 const bookSchema = new Schema<IBook>({
   title: { type: String, required: true },
   author: { type: String, required: true },
@@ -20,6 +22,8 @@ const bookSchema = new Schema<IBook>({
   available: { type: Boolean, default: true }
 }, { timestamps: true });
 
+
+// static methods
 bookSchema.statics.isAvailable = async function (bookId: string, quantity: number) {
   const book = await this.findById(bookId);
   if (!book) throw new Error('Book not found');

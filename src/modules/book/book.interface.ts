@@ -1,5 +1,7 @@
 export type TGenre = 'FICTION' | 'NON_FICTION' | 'SCIENCE' | 'HISTORY' | 'BIOGRAPHY' | 'FANTASY';
 
+
+// book interface
 export interface IBook {
   title: string;
   author: string;

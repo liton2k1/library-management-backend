@@ -1,6 +1,8 @@
 import { Request, Response, NextFunction } from 'express';
 import { BookService } from './book.service';
 
+
+// create a book
 const createBook = async (req: Request, res: Response, next: NextFunction) => {
     try {
         const result = await BookService.createBook(req.body);
@@ -14,6 +16,8 @@ const createBook = async (req: Request, res: Response, next: NextFunction) => {
     }
 };
 
+
+// get all books
 const getAllBooks = async (req: Request, res: Response, next: NextFunction) => {
     try {
         const books = await BookService.getAllBooks(req.query);
@@ -27,6 +31,8 @@ const getAllBooks = async (req: Request, res: Response, next: NextFunction) => {
     }
 };
 
+
+// get a book by id
 const getBookById = async (req: Request, res: Response, next: NextFunction) => {
     try {
         const book = await BookService.getBookById(req.params.bookId);
@@ -40,6 +46,8 @@ const getBookById = async (req: Request, res: Response, next: NextFunction) => {
     }
 };
 
+
+// update a book
 const updateBook = async (req: Request, res: Response, next: NextFunction) => {
     try {
         const book = await BookService.updateBook(req.params.bookId, req.body);
@@ -53,6 +61,8 @@ const updateBook = async (req: Request, res: Response, next: NextFunction) => {
     }
 };
 
+
+// delete a book
 const deleteBook = async (req: Request, res: Response, next: NextFunction) => {
     try {
         const book = await BookService.deleteBook(req.params.bookId);

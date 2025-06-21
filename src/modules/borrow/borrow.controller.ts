@@ -1,6 +1,8 @@
 import { Request, Response, NextFunction } from 'express';
 import { BorrowService } from './borrow.service';
 
+
+// borrow a book
  const borrowBook = async (req: Request, res: Response, next: NextFunction) => {
   try {
     const result = await BorrowService.borrowBook(req.body);
@@ -10,6 +12,8 @@ import { BorrowService } from './borrow.service';
   }
 };
 
+
+// get borrow summary
  const getBorrowSummary = async (req: Request, res: Response, next: NextFunction) => {
   try {
     const summary = await BorrowService.getBorrowSummary();

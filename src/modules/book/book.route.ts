@@ -3,6 +3,7 @@ import { BookController } from './book.controller';
 
 const router = express.Router();
 
+// books routes
 router.post('/', BookController.createBook);
 router.get('/', BookController.getAllBooks);
 router.get('/:bookId', BookController.getBookById);

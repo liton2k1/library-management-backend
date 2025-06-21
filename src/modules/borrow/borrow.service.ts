@@ -1,8 +1,12 @@
 import { Borrow } from './borrow.model';
 
- const borrowBook = async (payload: any) => await Borrow.create(payload);
 
- const getBorrowSummary = async () => {
+// borrow book
+const borrowBook = async (payload: any) => await Borrow.create(payload);
+
+
+//  get borrow summary
+const getBorrowSummary = async () => {
   const result = await Borrow.aggregate([
     {
       $group: {
@@ -33,6 +37,8 @@ import { Borrow } from './borrow.model';
     },
   ]);
 
+
+  // return result
   return result.map(({ book, totalQuantity }) => ({
     book,
     totalQuantity,
