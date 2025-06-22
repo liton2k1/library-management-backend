@@ -26,13 +26,17 @@ A RESTful API for managing books and borrowing in a library system built with **
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) (v16+ recommended)
-- [MongoDB](https://www.mongodb.com/) installed and running
+- [TypeScript](https://www.typescriptlang.org/)
+- [Node.js](https://nodejs.org/)
+- [Express.js](https://expressjs.com/)
+- [MongoDB](https://www.mongodb.com/)
 
 ### Installation
 
 1. Clone the repository
 
    ```bash
-   git clone https://github.com/your-username/library-management-api.git
-   cd library-management-api
+   git clone https://github.com/liton2k1/library-management.git
+   cd library-management
+   npm install
+   npm run dev
