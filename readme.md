@@ -30,6 +30,7 @@ A RESTful API for managing books and borrowing in a library system built with **
 - [Node.js](https://nodejs.org/)
 - [Express.js](https://expressjs.com/)
 - [MongoDB](https://www.mongodb.com/)
+- [Mongoose](https://mongoosejs.com/)
 
 ### Installation
 
