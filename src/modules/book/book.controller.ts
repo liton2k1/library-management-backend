@@ -10,7 +10,7 @@ const createBook = async (req: Request, res: Response, next: NextFunction) => {
             success: true,
             message: 'Book created successfully',
             data: result,
-        });
+        }); 
     } catch (error) {
         next(error);
     }
